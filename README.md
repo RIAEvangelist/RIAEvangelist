@@ -194,6 +194,23 @@ The public package repositories with purpose-built header artwork, maintained th
 </table>
 <!-- profile-package-showcase:end -->
 
+## AI plugins & MCP tools
+
+Local-first MCP servers and Antigravity plugins built to work across Google Antigravity, OpenAI Codex, Claude Desktop & Code, Cursor, Windsurf, and any standard MCP client.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/RIAEvangelist/roshi-signal-mcp"><img src="https://raw.githubusercontent.com/RIAEvangelist/roshi-signal-mcp/main/assets/roshi-signal-mcp-header.png" width="100%" alt="Roshi's Signal MCP — local Signal export, privacy redaction, watch triggers, and sending"></a><br>
+      <a href="https://github.com/RIAEvangelist/roshi-signal-mcp"><strong>Roshi's Signal MCP</strong></a><br>
+      <sub><code>v0.2.0</code> · <code>agy plugin install RIAEvangelist/roshi-signal-mcp</code></sub><br>
+      <sub>Live read-only Signal Desktop search, crash-safe resumable media exports, lockable ignore lists &amp; text redaction, watch/trigger rules, and optional sending across all major MCP AI clients.</sub><br>
+      <sub><a href="https://github.com/RIAEvangelist/roshi-signal-mcp">Source ↗</a> · <a href="https://riaevangelist.github.io/roshi-signal-mcp/">Site ↗</a></sub>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
+</table>
+
 <!-- profile-music-catalog:start -->
 ## Music catalog
 
