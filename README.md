@@ -33,7 +33,7 @@
 
 <!-- profile-telemetry-counts:start -->
 <p align="center">
-  <strong>41 displayed NPM modules · 130 public repositories · two owned identities</strong><br>
+  <strong>41 displayed NPM modules · 131 public repositories · two owned identities</strong><br>
   <a href="https://riaevangelist.github.io/RIAEvangelist/"><strong>Explore the live package pulse and complete code atlas →</strong></a>
 </p>
 <!-- profile-telemetry-counts:end -->
@@ -41,11 +41,11 @@
 <!-- profile-npm-history-chart:start -->
 <p align="center">
   <a href="https://riaevangelist.github.io/RIAEvangelist/#history">
-    <img src="assets/npm-history-chart/2026-12-03T07-18-56.045Z.svg" width="100%" alt="All modules: 1,651,502,209 recorded NPM downloads through December 2, 2026">
+    <img src="assets/npm-history-chart/2026-12-04T07-32-09.618Z.svg" width="100%" alt="All modules: 1,652,632,119 recorded NPM downloads through December 3, 2026">
   </a>
 </p>
 
-<p align="center"><sub>Automatically refreshed daily. Downloads through December 2, 2026. Open the dashboard to explore each module and year.</sub></p>
+<p align="center"><sub>Automatically refreshed daily. Downloads through December 3, 2026. Open the dashboard to explore each module and year.</sub></p>
 <!-- profile-npm-history-chart:end -->
 
 The source archive, headline totals, and All modules charts include every public package maintained by the owned [`riaevangelist`](https://www.npmjs.com/~riaevangelist) and [`thewizardnexus`](https://www.npmjs.com/~thewizardnexus) identities. The individual catalog displays the curated profile selection, while per-module views and the repository atlas explain the visible work across both accounts. Counts use the official NPM API and refresh automatically each day. They represent package downloads, rather than unique people or verified installations.

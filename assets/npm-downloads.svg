@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="980" height="650" viewBox="0 0 980 650" role="img" aria-labelledby="title description">
   <title id="title">RIAEvangelist NPM download telemetry</title>
-  <desc id="description">5,706,014 weekly, 25,079,936 monthly, and 275,462,347 yearly downloads across all 44 maintained modules, followed by the top five displayed modules.</desc>
+  <desc id="description">5,789,053 weekly, 25,224,863 monthly, and 275,569,383 yearly downloads across all 44 maintained modules, followed by the top five displayed modules.</desc>
   <defs>
     <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
       <stop stop-color="#151226"/>
@@ -33,20 +33,20 @@
   <g transform="translate(48 145)">
     <rect width="280" height="138" rx="18" fill="#0c0b17" stroke="#352c4c"/>
     <text x="22" y="36" class="metric-label">WEEKLY</text>
-    <text x="22" y="82" class="metric">5.7M</text>
-    <text x="22" y="111" class="foot">5,706,014 downloads</text>
+    <text x="22" y="82" class="metric">5.8M</text>
+    <text x="22" y="111" class="foot">5,789,053 downloads</text>
   </g>
   <g transform="translate(350 145)">
     <rect width="280" height="138" rx="18" fill="#0c0b17" stroke="#352c4c"/>
     <text x="22" y="36" class="metric-label">MONTHLY</text>
-    <text x="22" y="82" class="metric">25.1M</text>
-    <text x="22" y="111" class="foot">25,079,936 downloads</text>
+    <text x="22" y="82" class="metric">25.2M</text>
+    <text x="22" y="111" class="foot">25,224,863 downloads</text>
   </g>
   <g transform="translate(652 145)">
     <rect width="280" height="138" rx="18" fill="#0c0b17" stroke="#352c4c"/>
     <text x="22" y="36" class="metric-label">YEARLY</text>
-    <text x="22" y="82" class="metric">275.5M</text>
-    <text x="22" y="111" class="foot">275,462,347 downloads</text>
+    <text x="22" y="82" class="metric">275.6M</text>
+    <text x="22" y="111" class="foot">275,569,383 downloads</text>
   </g>
   <text x="48" y="335" class="eyebrow">TOP MODULES</text>
   <text x="525" y="335" class="column">WEEK</text>
@@ -55,29 +55,29 @@
   <path d="M48 352H932" stroke="#2e2947"/>
   <text x="56" y="390" class="rank">01</text>
       <text x="104" y="390" class="package">js-message</text>
-      <text x="525" y="390" class="value">1,295,910</text>
-      <text x="710" y="390" class="value">5,721,503</text>
-      <text x="918" y="390" class="value">64,011,228</text>
+      <text x="525" y="390" class="value">1,315,627</text>
+      <text x="710" y="390" class="value">5,753,963</text>
+      <text x="918" y="390" class="value">64,029,937</text>
       <text x="56" y="433" class="rank">02</text>
       <text x="104" y="433" class="package">easy-stack</text>
-      <text x="525" y="433" class="value">1,293,412</text>
-      <text x="710" y="433" class="value">5,709,907</text>
-      <text x="918" y="433" class="value">62,064,824</text>
+      <text x="525" y="433" class="value">1,313,825</text>
+      <text x="710" y="433" class="value">5,742,966</text>
+      <text x="918" y="433" class="value">62,091,774</text>
       <text x="56" y="476" class="rank">03</text>
       <text x="104" y="476" class="package">event-pubsub</text>
-      <text x="525" y="476" class="value">1,270,509</text>
-      <text x="710" y="476" class="value">5,615,617</text>
-      <text x="918" y="476" class="value">61,085,888</text>
+      <text x="525" y="476" class="value">1,289,157</text>
+      <text x="710" y="476" class="value">5,647,825</text>
+      <text x="918" y="476" class="value">61,126,180</text>
       <text x="56" y="519" class="rank">04</text>
       <text x="104" y="519" class="package">js-queue</text>
-      <text x="525" y="519" class="value">843,317</text>
-      <text x="710" y="519" class="value">3,707,282</text>
-      <text x="918" y="519" class="value">40,935,421</text>
+      <text x="525" y="519" class="value">857,212</text>
+      <text x="710" y="519" class="value">3,728,493</text>
+      <text x="918" y="519" class="value">40,951,270</text>
       <text x="56" y="562" class="rank">05</text>
       <text x="104" y="562" class="package">node-ipc</text>
-      <text x="525" y="562" class="value">846,370</text>
-      <text x="710" y="562" class="value">3,716,495</text>
-      <text x="918" y="562" class="value">40,809,044</text>
+      <text x="525" y="562" class="value">859,017</text>
+      <text x="710" y="562" class="value">3,736,989</text>
+      <text x="918" y="562" class="value">40,839,372</text>
   <path d="M48 615H932" stroke="#2e2947"/>
-  <text x="48" y="637" class="foot">44 packages in totals · 41 individually displayed · riaevangelist + thewizardnexus · refreshed Dec 3, 2026 UTC</text>
+  <text x="48" y="637" class="foot">44 packages in totals · 41 individually displayed · riaevangelist + thewizardnexus · refreshed Dec 4, 2026 UTC</text>
 </svg>

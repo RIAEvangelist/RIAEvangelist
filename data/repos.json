@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:18:55.983Z",
+  "generatedAt": "2026-12-04T07:32:08.548Z",
   "owners": [
     {
       "login": "RIAEvangelist",
@@ -9,7 +9,7 @@
       "url": "https://github.com/RIAEvangelist",
       "followers": 248,
       "following": 45,
-      "repositoryCount": 120
+      "repositoryCount": 121
     },
     {
       "login": "TheWizardNexus",
@@ -23,13 +23,34 @@
     }
   ],
   "counts": {
-    "total": 130,
-    "original": 92,
+    "total": 131,
+    "original": 93,
     "forks": 38,
     "archived": 0,
     "stars": 1554
   },
   "repositories": [
+    {
+      "name": "roshi-signal-mcp",
+      "fullName": "RIAEvangelist/roshi-signal-mcp",
+      "owner": "RIAEvangelist",
+      "description": "Read, search, export, redact, watch, and send Signal Desktop messages from Antigravity, Codex, Claude, Cursor, or any MCP client.",
+      "explanation": "Read, search, export, redact, watch, and send Signal Desktop messages from Antigravity, Codex, Claude, Cursor, or any MCP client.",
+      "url": "https://github.com/RIAEvangelist/roshi-signal-mcp",
+      "homepage": null,
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "watchers": 0,
+      "archived": false,
+      "disabled": false,
+      "fork": false,
+      "topics": [],
+      "license": "MIT",
+      "createdAt": "2026-12-04T07:26:34Z",
+      "updatedAt": "2026-12-04T07:31:54Z"
+    },
     {
       "name": "node-http-server",
       "fullName": "RIAEvangelist/node-http-server",
@@ -147,7 +168,7 @@
       "homepage": null,
       "language": "JavaScript",
       "stars": 577,
-      "forks": 141,
+      "forks": 142,
       "openIssues": 20,
       "watchers": 577,
       "archived": false,
