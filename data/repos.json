@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T07:32:08.548Z",
+  "generatedAt": "2026-12-04T14:50:33.477Z",
   "owners": [
     {
       "login": "RIAEvangelist",
@@ -9,7 +9,7 @@
       "url": "https://github.com/RIAEvangelist",
       "followers": 248,
       "following": 45,
-      "repositoryCount": 121
+      "repositoryCount": 122
     },
     {
       "login": "TheWizardNexus",
@@ -23,13 +23,34 @@
     }
   ],
   "counts": {
-    "total": 131,
+    "total": 132,
     "original": 93,
-    "forks": 38,
+    "forks": 39,
     "archived": 0,
     "stars": 1554
   },
   "repositories": [
+    {
+      "name": "awesome-mcp-servers",
+      "fullName": "RIAEvangelist/awesome-mcp-servers",
+      "owner": "RIAEvangelist",
+      "description": "A collection of MCP servers.",
+      "explanation": "A collection of MCP servers.",
+      "url": "https://github.com/RIAEvangelist/awesome-mcp-servers",
+      "homepage": "https://glama.ai/mcp/servers",
+      "language": "Unclassified",
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "watchers": 0,
+      "archived": false,
+      "disabled": false,
+      "fork": true,
+      "topics": [],
+      "license": "MIT",
+      "createdAt": "2026-12-04T10:22:07Z",
+      "updatedAt": "2026-12-04T10:22:07Z"
+    },
     {
       "name": "roshi-signal-mcp",
       "fullName": "RIAEvangelist/roshi-signal-mcp",
@@ -37,7 +58,7 @@
       "description": "Read, search, export, redact, watch, and send Signal Desktop messages from Antigravity, Codex, Claude, Cursor, or any MCP client.",
       "explanation": "Read, search, export, redact, watch, and send Signal Desktop messages from Antigravity, Codex, Claude, Cursor, or any MCP client.",
       "url": "https://github.com/RIAEvangelist/roshi-signal-mcp",
-      "homepage": null,
+      "homepage": "https://riaevangelist.github.io/roshi-signal-mcp/",
       "language": "Python",
       "stars": 0,
       "forks": 0,
@@ -46,10 +67,20 @@
       "archived": false,
       "disabled": false,
       "fork": false,
-      "topics": [],
+      "topics": [
+        "antigravity-plugin",
+        "claude-code-plugin",
+        "codex",
+        "mcp",
+        "mcp-server",
+        "privacy",
+        "redaction",
+        "signal",
+        "signal-desktop"
+      ],
       "license": "MIT",
       "createdAt": "2026-12-04T07:26:34Z",
-      "updatedAt": "2026-12-04T07:31:54Z"
+      "updatedAt": "2026-12-04T08:52:43Z"
     },
     {
       "name": "node-http-server",

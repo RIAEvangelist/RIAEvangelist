@@ -33,7 +33,7 @@
 
 <!-- profile-telemetry-counts:start -->
 <p align="center">
-  <strong>41 displayed NPM modules · 131 public repositories · two owned identities</strong><br>
+  <strong>41 displayed NPM modules · 132 public repositories · two owned identities</strong><br>
   <a href="https://riaevangelist.github.io/RIAEvangelist/"><strong>Explore the live package pulse and complete code atlas →</strong></a>
 </p>
 <!-- profile-telemetry-counts:end -->
@@ -41,7 +41,7 @@
 <!-- profile-npm-history-chart:start -->
 <p align="center">
   <a href="https://riaevangelist.github.io/RIAEvangelist/#history">
-    <img src="assets/npm-history-chart/2026-12-04T07-32-09.618Z.svg" width="100%" alt="All modules: 1,652,632,119 recorded NPM downloads through December 3, 2026">
+    <img src="assets/npm-history-chart/2026-12-04T14-50-33.570Z.svg" width="100%" alt="All modules: 1,653,719,330 recorded NPM downloads through December 3, 2026">
   </a>
 </p>
 
