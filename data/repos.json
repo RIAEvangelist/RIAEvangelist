@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:24:54.994Z",
+  "generatedAt": "2026-12-09T20:57:22.163Z",
   "owners": [
     {
       "login": "RIAEvangelist",
@@ -30,6 +30,27 @@
     "stars": 1554
   },
   "repositories": [
+    {
+      "name": "starbeards-library",
+      "fullName": "RIAEvangelist/starbeards-library",
+      "owner": "RIAEvangelist",
+      "description": "A library of Starbeard, Uni, JuJu and their friends greatest adventures!",
+      "explanation": "A library of Starbeard, Uni, JuJu and their friends greatest adventures!",
+      "url": "https://github.com/RIAEvangelist/starbeards-library",
+      "homepage": "https://riaevangelist.github.io/starbeards-library/",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "watchers": 0,
+      "archived": false,
+      "disabled": false,
+      "fork": false,
+      "topics": [],
+      "license": "AGPL-3.0",
+      "createdAt": "2026-09-08T00:23:37Z",
+      "updatedAt": "2026-12-09T01:13:46Z"
+    },
     {
       "name": "starbeards-coloring",
       "fullName": "RIAEvangelist/starbeards-coloring",
@@ -696,27 +717,6 @@
       "license": "MIT",
       "createdAt": "2022-01-23T21:51:51Z",
       "updatedAt": "2026-10-26T22:02:17Z"
-    },
-    {
-      "name": "starbeards-library",
-      "fullName": "RIAEvangelist/starbeards-library",
-      "owner": "RIAEvangelist",
-      "description": "A library of Starbeard, Uni, JuJu and their friends greatest adventures!",
-      "explanation": "A library of Starbeard, Uni, JuJu and their friends greatest adventures!",
-      "url": "https://github.com/RIAEvangelist/starbeards-library",
-      "homepage": null,
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "openIssues": 0,
-      "watchers": 0,
-      "archived": false,
-      "disabled": false,
-      "fork": false,
-      "topics": [],
-      "license": "AGPL-3.0",
-      "createdAt": "2026-09-08T00:23:37Z",
-      "updatedAt": "2026-10-05T16:42:15Z"
     },
     {
       "name": "ws-share",
