@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T21:34:51.178Z",
+  "generatedAt": "2026-12-15T01:41:55.986Z",
   "owners": [
     {
       "login": "RIAEvangelist",
@@ -9,7 +9,7 @@
       "url": "https://github.com/RIAEvangelist",
       "followers": 248,
       "following": 45,
-      "repositoryCount": 140
+      "repositoryCount": 143
     },
     {
       "login": "TheWizardNexus",
@@ -23,13 +23,104 @@
     }
   ],
   "counts": {
-    "total": 151,
-    "original": 112,
+    "total": 154,
+    "original": 115,
     "forks": 39,
     "archived": 0,
     "stars": 1554
   },
   "repositories": [
+    {
+      "name": "roshi-linkedin-mcp",
+      "fullName": "RIAEvangelist/roshi-linkedin-mcp",
+      "owner": "RIAEvangelist",
+      "description": "100% local LinkedIn MCP powered by TWiN's Bridge MV3 — Profile, Feed & Posts, Messaging, Connections, Jobs, Creator Analytics, Official REST API, Offline Export Importer, SHA-256 FTS5 Vault & Studio Dashboard",
+      "explanation": "100% local LinkedIn MCP powered by TWiN's Bridge MV3 — Profile, Feed & Posts, Messaging, Connections, Jobs, Creator Analytics, Official REST API, Offline Export Importer, SHA-256 FTS5 Vault & Studio Dashboard",
+      "url": "https://github.com/RIAEvangelist/roshi-linkedin-mcp",
+      "homepage": "https://riaevangelist.github.io/roshi-linkedin-mcp/",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "watchers": 0,
+      "archived": false,
+      "disabled": false,
+      "fork": false,
+      "topics": [
+        "antigravity",
+        "hermes",
+        "linkedin",
+        "local-first",
+        "mcp",
+        "mcp-server",
+        "twin-bridge"
+      ],
+      "license": "MIT",
+      "createdAt": "2026-12-14T05:01:33Z",
+      "updatedAt": "2026-12-14T05:01:44Z"
+    },
+    {
+      "name": "roshi-google-meet-mcp",
+      "fullName": "RIAEvangelist/roshi-google-meet-mcp",
+      "owner": "RIAEvangelist",
+      "description": "100% local multi-AI Google Meet MCP — per-AI email/Chrome profile/avatar identity, WebRTC mic & camera injection, raise hand, reactions, live captions, in-call chat, SHA-256 FTS5 vault, and Phase 1 + Phase 2 local real-time lip-sync studio.",
+      "explanation": "100% local multi-AI Google Meet MCP — per-AI email/Chrome profile/avatar identity, WebRTC mic & camera injection, raise hand, reactions, live captions, in-call chat, SHA-256 FTS5 vault, and Phase 1 + Phase 2 local real-time lip-sync studio.",
+      "url": "https://github.com/RIAEvangelist/roshi-google-meet-mcp",
+      "homepage": "https://riaevangelist.github.io/roshi-google-meet-mcp/",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "watchers": 0,
+      "archived": false,
+      "disabled": false,
+      "fork": false,
+      "topics": [
+        "antigravity",
+        "google-meet",
+        "hermes",
+        "lipsync",
+        "local-first",
+        "mcp",
+        "mcp-server",
+        "webrtc"
+      ],
+      "license": "MIT",
+      "createdAt": "2026-12-14T02:10:33Z",
+      "updatedAt": "2026-12-14T02:11:25Z"
+    },
+    {
+      "name": "roshi-meta-mcp",
+      "fullName": "RIAEvangelist/roshi-meta-mcp",
+      "owner": "RIAEvangelist",
+      "description": "100% local unified Meta Suite MCP (Facebook, Messenger, Instagram, Threads, WhatsApp Web & Meta Business Suite) with TWiN's Bridge, DPAPI-encrypted Graph/Threads APIs, offline export importer, SHA-256 FTS5 vault & dry-run-safe Studio.",
+      "explanation": "100% local unified Meta Suite MCP (Facebook, Messenger, Instagram, Threads, WhatsApp Web & Meta Business Suite) with TWiN's Bridge, DPAPI-encrypted Graph/Threads APIs, offline export importer, SHA-256 FTS5 vault & dry-run-safe Studio.",
+      "url": "https://github.com/RIAEvangelist/roshi-meta-mcp",
+      "homepage": "https://riaevangelist.github.io/roshi-meta-mcp/",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "watchers": 0,
+      "archived": false,
+      "disabled": false,
+      "fork": false,
+      "topics": [
+        "facebook",
+        "instagram",
+        "local-first",
+        "mcp",
+        "mcp-server",
+        "messenger",
+        "meta",
+        "roshi-mcp",
+        "threads",
+        "whatsapp"
+      ],
+      "license": "MIT",
+      "createdAt": "2026-12-13T23:02:49Z",
+      "updatedAt": "2026-12-13T23:03:28Z"
+    },
     {
       "name": "roshi-truefiling-mcp",
       "fullName": "RIAEvangelist/roshi-truefiling-mcp",
@@ -47,17 +138,28 @@
       "disabled": false,
       "fork": false,
       "topics": [
+        "antigravity",
+        "claude-code",
+        "codex",
         "court",
         "efiling",
+        "github-copilot",
+        "hermes",
         "legal",
+        "local-first",
         "mcp",
+        "mcp-server",
         "model-context-protocol",
         "roshi",
-        "truefiling"
+        "roshi-mcp",
+        "truefiling",
+        "twin",
+        "vscode",
+        "windows-mcp"
       ],
       "license": "MIT",
       "createdAt": "2026-12-13T02:44:55Z",
-      "updatedAt": "2026-12-13T02:45:11Z"
+      "updatedAt": "2026-12-13T22:27:38Z"
     },
     {
       "name": "roshi-google-music-mcp",
@@ -76,17 +178,27 @@
       "disabled": false,
       "fork": false,
       "topics": [
+        "antigravity",
+        "claude-code",
+        "codex",
+        "github-copilot",
+        "hermes",
         "jukebox",
         "local-first",
         "mcp",
+        "mcp-server",
         "model-context-protocol",
         "music",
         "roshi",
+        "roshi-mcp",
+        "twin",
+        "vscode",
+        "windows-mcp",
         "youtube-music"
       ],
       "license": "MIT",
       "createdAt": "2026-12-13T02:44:43Z",
-      "updatedAt": "2026-12-13T02:44:57Z"
+      "updatedAt": "2026-12-13T22:27:37Z"
     },
     {
       "name": "roshi-ftr-mcp",
@@ -105,17 +217,28 @@
       "disabled": false,
       "fork": false,
       "topics": [
+        "antigravity",
         "audio",
+        "claude-code",
+        "codex",
         "courtroom",
         "ftr",
+        "github-copilot",
+        "hermes",
         "legal",
+        "local-first",
         "mcp",
+        "mcp-server",
         "model-context-protocol",
-        "roshi"
+        "roshi",
+        "roshi-mcp",
+        "twin",
+        "vscode",
+        "windows-mcp"
       ],
       "license": "MIT",
       "createdAt": "2026-12-13T02:44:31Z",
-      "updatedAt": "2026-12-13T02:44:46Z"
+      "updatedAt": "2026-12-13T22:27:36Z"
     },
     {
       "name": "roshi-chase-mcp",
@@ -134,17 +257,27 @@
       "disabled": false,
       "fork": false,
       "topics": [
+        "antigravity",
         "chase",
+        "claude-code",
+        "codex",
         "finance",
+        "github-copilot",
+        "hermes",
         "local-first",
         "mcp",
+        "mcp-server",
         "model-context-protocol",
         "roshi",
+        "roshi-mcp",
+        "twin",
+        "vscode",
+        "windows-mcp",
         "zelle"
       ],
       "license": "MIT",
       "createdAt": "2026-12-13T02:44:18Z",
-      "updatedAt": "2026-12-13T02:44:33Z"
+      "updatedAt": "2026-12-13T22:27:35Z"
     },
     {
       "name": "roshi-cert-manager-mcp",
@@ -153,7 +286,7 @@
       "description": "100% local Root CA, live Port-443 SNI hot-reload, mDNS & MCP SAN auto-sync, multi-store trust auditing, custom .local domains, and standalone PEM/PFX certificate issuance.",
       "explanation": "100% local Root CA, live Port-443 SNI hot-reload, mDNS & MCP SAN auto-sync, multi-store trust auditing, custom .local domains, and standalone PEM/PFX certificate issuance.",
       "url": "https://github.com/RIAEvangelist/roshi-cert-manager-mcp",
-      "homepage": null,
+      "homepage": "https://riaevangelist.github.io/roshi-cert-manager-mcp/",
       "language": "Python",
       "stars": 0,
       "forks": 0,
@@ -163,17 +296,28 @@
       "disabled": false,
       "fork": false,
       "topics": [
+        "antigravity",
         "certificates",
+        "claude-code",
+        "codex",
+        "github-copilot",
+        "hermes",
         "https",
         "local-ca",
+        "local-first",
         "mcp",
+        "mcp-server",
         "model-context-protocol",
         "roshi",
-        "tls"
+        "roshi-mcp",
+        "tls",
+        "twin",
+        "vscode",
+        "windows-mcp"
       ],
       "license": "MIT",
       "createdAt": "2026-12-13T02:44:05Z",
-      "updatedAt": "2026-12-13T02:44:20Z"
+      "updatedAt": "2026-12-13T22:27:34Z"
     },
     {
       "name": "starbeards-library",
