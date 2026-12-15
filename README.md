@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://riaevangelist.github.io/RIAEvangelist/">
-    <img src="assets/profile-header.png" width="100%" alt="RIAEvangelist — traditional JavaScript, ridiculous reach">
+    <img src="assets/profile-header.png" width="100%" alt="Roshi (RIAEvangelist) — traditional JavaScript, local-first AI & MCP, open source, music, service, and Zen">
   </a>
 </p>
 
@@ -15,7 +15,7 @@
 
 ### RIAEvangelist
 
-**USAF Veteran · Traditional JavaScript Engineer · AI Whisperer · Creator · Mental Health Advocate**
+**USAF Veteran · Traditional JavaScript Engineer · Local-First AI & MCP Architect · Creator · Mental Health Advocate**
 
 [![Profile views](https://komarev.com/ghpvc/?username=RIAEvangelist&style=for-the-badge&color=ff69b4)](https://github.com/RIAEvangelist) [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/RIAEvangelist) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/turtlesallthewaydown/) [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/brandonnozakimiller)
 
@@ -66,7 +66,7 @@ The source archive, headline totals, and All modules charts include every public
 
 ![USAF Veteran](https://img.shields.io/badge/USAF-Veteran-00308F?style=for-the-badge&logo=unitedstatesairforce&logoColor=white) ![Mental Health Advocate](https://img.shields.io/badge/Mental%20Health-Advocate-6F42C1?style=for-the-badge)
 
-As a USAF veteran and mental health advocate, I am working to make support more human, accessible, and stigma-free. The focus is on practical tools, community, and honest conversations that respect lived experience, especially for veterans navigating transition, isolation, and mental-health challenges.
+As a USAF veteran and mental health advocate, I am working to make support more human, accessible, and stigma-free—including through [The Wizard Nexus](https://www.thewizardnexus.com/) (**PreCrisis AI** & **KEMPO**) and the veteran-owned [Zen Sentry Foundation](https://thewizardnexus.github.io/Zen-Sentry-Foundation/). The focus is on practical tools, community, and honest conversations that respect lived experience, especially for veterans navigating transition, isolation, and mental-health challenges.
 
 [Read the service & community chapter →](https://riaevangelist.github.io/RIAEvangelist/story/service/)
 
@@ -82,9 +82,9 @@ I explore entrepreneurship as a practice: create useful things, learn in public,
 
 ### Technology & open source
 
-![JavaScript](https://img.shields.io/badge/JavaScript-Traditional-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![AI](https://img.shields.io/badge/AI-Human%20Centered-FF69B4?style=for-the-badge) ![Open Source](https://img.shields.io/badge/Open%20Source-3DA639?style=for-the-badge&logo=opensourceinitiative&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-Traditional-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![MCP](https://img.shields.io/badge/Local--First-21%20MCP%20Servers-38BDF8?style=for-the-badge) ![AI](https://img.shields.io/badge/AI-Human%20Centered-FF69B4?style=for-the-badge) ![Open Source](https://img.shields.io/badge/Open%20Source-3DA639?style=for-the-badge&logo=opensourceinitiative&logoColor=white)
 
-I build with traditional JavaScript, Node.js, AI-assisted workflows, and open-source tools. I am especially interested in technology that gives people more agency, makes complex systems understandable, and turns ambitious ideas into practical outcomes.
+I build with traditional JavaScript, Node.js, local-first AI & MCP systems, and open-source tools. Alongside **1.66+ billion** recorded NPM package downloads, I maintain a suite of **21 local-first Roshi MCP servers**, browser-native storage tools (**DBOPFS**), and human-centered AI safety frameworks ([Life-First Framework](https://riaevangelist.github.io/life-first-framework/) and [KEMPO](https://thewizardnexus.github.io/KEMPO/)). I am especially interested in technology that gives people real agency, keeps private data on hardware they control, and turns ambitious ideas into practical outcomes.
 
 [Read the technology chapter—from bionic vision to local-first tools →](https://riaevangelist.github.io/RIAEvangelist/story/technology/)
 
@@ -194,22 +194,182 @@ The public package repositories with purpose-built header artwork, maintained th
 </table>
 <!-- profile-package-showcase:end -->
 
-## AI plugins & MCP tools
+## Local-first AI plugins & MCP ecosystem
 
-Local-first MCP servers and Antigravity plugins built to work across Google Antigravity, OpenAI Codex, Claude Desktop & Code, Cursor, Windsurf, and any standard MCP client.
+**21 local-first MCP servers** built to run on hardware you control—never a cloud SaaS—with canonical `https://roshi.<service>.local/` HTTPS dashboards, opt-in authenticated LAN sharing, and first-class support across **Google Antigravity**, **Hermes**, **OpenClaw**, **OpenAI Codex**, **Claude Desktop & Code**, **Cursor**, **Windsurf**, **VS Code**, and any standard MCP client.
+
+Start with **Roshi's Environment MCP** (`roshi-environment-mcp`) to browse, install, update, and orchestrate the entire ecosystem and local AI model workday.
 
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/RIAEvangelist/roshi-environment-mcp"><img src="https://raw.githubusercontent.com/RIAEvangelist/roshi-environment-mcp/main/assets/roshi-environment-mcp-header.png" width="100%" alt="Roshi's Environment MCP — local MCP marketplace, multi-host installer, and AI model workday orchestrator"></a><br>
+      <a href="https://github.com/RIAEvangelist/roshi-environment-mcp"><strong>Roshi's Environment MCP</strong></a><br>
+      <sub><code>v0.2.2</code> · Core Boot Quartet · <code>roshi.env.local</code></sub><br>
+      <sub>Unified local Roshi MCP marketplace, multi-host plugin installer (Antigravity, Hermes, Codex, Claude, OpenClaw, Cursor, VS Code), and AI model workday orchestrator.</sub><br>
+      <sub><a href="https://github.com/RIAEvangelist/roshi-environment-mcp">Source ↗</a> · <a href="https://riaevangelist.github.io/roshi-environment-mcp/">Site ↗</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/RIAEvangelist/roshi-server-manager-mcp"><img src="https://raw.githubusercontent.com/RIAEvangelist/roshi-server-manager-mcp/main/assets/roshi-server-manager-mcp-header.png" width="100%" alt="Roshi's Server Manager MCP — local server guardian, roshi.*.local HTTPS routing, and Keisaku defense"></a><br>
+      <a href="https://github.com/RIAEvangelist/roshi-server-manager-mcp"><strong>Roshi's Server Manager MCP</strong></a><br>
+      <sub><code>v0.2.3</code> · Core Boot Quartet · <code>roshi.servers.local</code></sub><br>
+      <sub>Cross-platform local server &amp; port guardian, automatic <code>roshi.*.local</code> HTTPS reverse proxy, live local/LAN/internet traffic telemetry, and Keisaku threat defense.</sub><br>
+      <sub><a href="https://github.com/RIAEvangelist/roshi-server-manager-mcp">Source ↗</a> · <a href="https://riaevangelist.github.io/roshi-server-manager-mcp/">Site ↗</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/RIAEvangelist/roshi-model-manager-mcp"><img src="https://raw.githubusercontent.com/RIAEvangelist/roshi-model-manager-mcp/main/assets/roshi-model-manager-mcp-header.png" width="100%" alt="Roshi's Model Manager MCP — universal local AI model manager, cache deduplicator, and VRAM governor"></a><br>
+      <a href="https://github.com/RIAEvangelist/roshi-model-manager-mcp"><strong>Roshi's Model Manager MCP</strong></a><br>
+      <sub><code>v0.3.1</code> · Core Boot Quartet · <code>roshi.models.local</code></sub><br>
+      <sub>Universal local AI model manager across LLMs, VLMs, embeddings, ASR, TTS, and media runners with cache deduplication, quantization, and collaborative GPU VRAM leases.</sub><br>
+      <sub><a href="https://github.com/RIAEvangelist/roshi-model-manager-mcp">Source ↗</a> · <a href="https://riaevangelist.github.io/roshi-model-manager-mcp/">Site ↗</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/RIAEvangelist/roshi-agent-board-mcp"><img src="https://raw.githubusercontent.com/RIAEvangelist/roshi-agent-board-mcp/main/assets/roshi-agent-board-mcp-header.png" width="100%" alt="Roshi's Agent Board MCP — local cross-project, cross-AI real-time message board and orchestration bus"></a><br>
+      <a href="https://github.com/RIAEvangelist/roshi-agent-board-mcp"><strong>Roshi's Agent Board MCP</strong></a><br>
+      <sub><code>v0.2.1</code> · Core Boot Quartet · <code>roshi.board.local</code></sub><br>
+      <sub>100% local cross-project, cross-AI message board and orchestration bus connecting Antigravity, Hermes, Codex, Claude Code, Cursor, and scripts with DMs, channels, locks, and handoffs.</sub><br>
+      <sub><a href="https://github.com/RIAEvangelist/roshi-agent-board-mcp">Source ↗</a> · <a href="https://riaevangelist.github.io/roshi-agent-board-mcp/">Site ↗</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/RIAEvangelist/roshi-signal-mcp"><img src="https://raw.githubusercontent.com/RIAEvangelist/roshi-signal-mcp/main/assets/roshi-signal-mcp-header.png" width="100%" alt="Roshi's Signal MCP — local Signal export, privacy redaction, watch triggers, and sending"></a><br>
       <a href="https://github.com/RIAEvangelist/roshi-signal-mcp"><strong>Roshi's Signal MCP</strong></a><br>
-      <sub><code>v0.2.0</code> · <code>agy plugin install RIAEvangelist/roshi-signal-mcp</code></sub><br>
-      <sub>Live read-only Signal Desktop search, crash-safe resumable media exports, lockable ignore lists &amp; text redaction, watch/trigger rules, and optional sending across all major MCP AI clients.</sub><br>
+      <sub><code>v0.4.1</code> · Messaging · <code>roshi.signal.local</code></sub><br>
+      <sub>Live Signal Desktop search, crash-safe resumable media exports, CLI-locked ignore lists &amp; text redaction, watch/trigger rules, and optional sending.</sub><br>
       <sub><a href="https://github.com/RIAEvangelist/roshi-signal-mcp">Source ↗</a> · <a href="https://riaevangelist.github.io/roshi-signal-mcp/">Site ↗</a></sub>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/RIAEvangelist/roshi-google-chat-mcp"><img src="https://raw.githubusercontent.com/RIAEvangelist/roshi-google-chat-mcp/main/assets/roshi-google-chat-mcp-header.png" width="100%" alt="Roshi's Google Chat MCP — multi-account Google Chat spaces, FTS5 vault, watch rules, and redaction"></a><br>
+      <a href="https://github.com/RIAEvangelist/roshi-google-chat-mcp"><strong>Roshi's Google Chat MCP</strong></a><br>
+      <sub><code>v0.3.7</code> · Messaging · <code>roshi.chat.local</code></sub><br>
+      <sub>Multi-account Google Chat (Workspace API, live Chrome CDP web session, and webhooks) with SHA-256 FTS5 archive, redaction, watch triggers, and dry-run-safe sending.</sub><br>
+      <sub><a href="https://github.com/RIAEvangelist/roshi-google-chat-mcp">Source ↗</a> · <a href="https://riaevangelist.github.io/roshi-google-chat-mcp/">Site ↗</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/RIAEvangelist/roshi-google-messages-mcp"><img src="https://raw.githubusercontent.com/RIAEvangelist/roshi-google-messages-mcp/main/assets/roshi-google-messages-mcp-header.png" width="100%" alt="Roshi's Google Messages MCP — local SMS, MMS, and RCS vault, OTP redaction, and messaging"></a><br>
+      <a href="https://github.com/RIAEvangelist/roshi-google-messages-mcp"><strong>Roshi's Google Messages MCP</strong></a><br>
+      <sub><code>v0.3.2</code> · Messaging · <code>roshi.messages.local</code></sub><br>
+      <sub>SMS, MMS, and RCS via Google Messages Web with live Chrome CDP broker, Android backup import, SHA-256 FTS5 archive, automatic OTP/2FA redaction, and watch rules.</sub><br>
+      <sub><a href="https://github.com/RIAEvangelist/roshi-google-messages-mcp">Source ↗</a> · <a href="https://riaevangelist.github.io/roshi-google-messages-mcp/">Site ↗</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/RIAEvangelist/roshi-google-meet-mcp"><img src="https://raw.githubusercontent.com/RIAEvangelist/roshi-google-meet-mcp/main/assets/roshi-google-meet-mcp-header.png" width="100%" alt="Roshi's Google Meet MCP — multi-AI Google Meet presence, WebRTC audio/video, and local lip-sync studio"></a><br>
+      <a href="https://github.com/RIAEvangelist/roshi-google-meet-mcp"><strong>Roshi's Google Meet MCP</strong></a><br>
+      <sub><code>v0.2.0</code> · Meetings · <code>roshi.meet.local</code></sub><br>
+      <sub>Multi-AI Google Meet presence with per-AI identity avatars, WebRTC mic &amp; camera injection, live captions, in-call chat, SHA-256 FTS5 archive, and local real-time lip-sync studio.</sub><br>
+      <sub><a href="https://github.com/RIAEvangelist/roshi-google-meet-mcp">Source ↗</a> · <a href="https://riaevangelist.github.io/roshi-google-meet-mcp/">Site ↗</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/RIAEvangelist/roshi-meta-mcp"><img src="https://raw.githubusercontent.com/RIAEvangelist/roshi-meta-mcp/main/assets/roshi-meta-mcp-header.png" width="100%" alt="Roshi's Meta MCP — unified local Meta Suite MCP for Facebook, Messenger, Instagram, Threads, and WhatsApp"></a><br>
+      <a href="https://github.com/RIAEvangelist/roshi-meta-mcp"><strong>Roshi's Meta MCP</strong></a><br>
+      <sub><code>v0.1.0</code> · Social &amp; Messaging · <code>roshi.meta.local</code></sub><br>
+      <sub>Unified local Meta Suite MCP (Facebook, Messenger, Instagram, Threads, WhatsApp Web &amp; Business Suite) with TWiN's Bridge, encrypted APIs, offline export import, and SHA-256 FTS5 vault.</sub><br>
+      <sub><a href="https://github.com/RIAEvangelist/roshi-meta-mcp">Source ↗</a> · <a href="https://riaevangelist.github.io/roshi-meta-mcp/">Site ↗</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/RIAEvangelist/roshi-linkedin-mcp"><img src="https://raw.githubusercontent.com/RIAEvangelist/roshi-linkedin-mcp/main/assets/roshi-linkedin-mcp-header.png" width="100%" alt="Roshi's LinkedIn MCP — local LinkedIn vault, messaging, posts, connections, and creator analytics"></a><br>
+      <a href="https://github.com/RIAEvangelist/roshi-linkedin-mcp"><strong>Roshi's LinkedIn MCP</strong></a><br>
+      <sub><code>v0.1.0</code> · Social &amp; Network · <code>roshi.linkedin.local</code></sub><br>
+      <sub>100% local LinkedIn MCP via TWiN's Bridge &amp; official REST API covering profile, posts, messaging, connections, jobs, creator analytics, offline export import, and dry-run-safe drafting.</sub><br>
+      <sub><a href="https://github.com/RIAEvangelist/roshi-linkedin-mcp">Source ↗</a> · <a href="https://riaevangelist.github.io/roshi-linkedin-mcp/">Site ↗</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/RIAEvangelist/roshi-recorder-mcp"><img src="https://raw.githubusercontent.com/RIAEvangelist/roshi-recorder-mcp/main/assets/roshi-recorder-mcp-header.png" width="100%" alt="Roshi's Recorder MCP — Google Recorder and local SHA-256 audio vault with transcript search and clips"></a><br>
+      <a href="https://github.com/RIAEvangelist/roshi-recorder-mcp"><strong>Roshi's Recorder MCP</strong></a><br>
+      <sub><code>v0.3.2</code> · Audio Vault · <code>roshi.recorder.local</code></sub><br>
+      <sub>Multi-account Google Recorder &amp; local SHA-256 audio vault with full-text transcript search, phrase-level playback, MP3/WAV/M4A clip extraction, and non-destructive sync.</sub><br>
+      <sub><a href="https://github.com/RIAEvangelist/roshi-recorder-mcp">Source ↗</a> · <a href="https://riaevangelist.github.io/roshi-recorder-mcp/">Site ↗</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/RIAEvangelist/roshi-transcription-mcp"><img src="https://raw.githubusercontent.com/RIAEvangelist/roshi-transcription-mcp/main/assets/roshi-transcription-mcp-header.png" width="100%" alt="Roshi's Transcription MCP — local GPU NVIDIA Nemotron diarization and court-reporter transcripts"></a><br>
+      <a href="https://github.com/RIAEvangelist/roshi-transcription-mcp"><strong>Roshi's Transcription MCP</strong></a><br>
+      <sub><code>v0.3.1</code> · Local GPU ASR · <code>roshi.transcription.local</code></sub><br>
+      <sub>Local GPU NVIDIA Nemotron diarization &amp; multi-pass ASR (Nemotron, Parakeet TDT v3, Whisper) with contextual speaker inference and court-reporter PDF/DOCX/SRT/VTT output.</sub><br>
+      <sub><a href="https://github.com/RIAEvangelist/roshi-transcription-mcp">Source ↗</a> · <a href="https://riaevangelist.github.io/roshi-transcription-mcp/">Site ↗</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/RIAEvangelist/roshi-speech-mcp"><img src="https://raw.githubusercontent.com/RIAEvangelist/roshi-speech-mcp/main/assets/roshi-speech-mcp-header.png" width="100%" alt="Roshi's Speech MCP — local Kokoro-82M, Magpie, and Qwen3-TTS voice output and attention hooks"></a><br>
+      <a href="https://github.com/RIAEvangelist/roshi-speech-mcp"><strong>Roshi's Speech MCP</strong></a><br>
+      <sub><code>v0.2.1</code> · Local TTS · <code>roshi.speech.local</code></sub><br>
+      <sub>100% local speech output, chimes, and narration using Kokoro-82M ONNX, Magpie 357M, and Qwen3-TTS (voice design &amp; cloning) with agent attention hooks and local trigger daemon.</sub><br>
+      <sub><a href="https://github.com/RIAEvangelist/roshi-speech-mcp">Source ↗</a> · <a href="https://riaevangelist.github.io/roshi-speech-mcp/">Site ↗</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/RIAEvangelist/roshi-google-music-mcp"><img src="https://raw.githubusercontent.com/RIAEvangelist/roshi-google-music-mcp/main/assets/roshi-google-music-mcp-header.png" width="100%" alt="Roshi's Google Music MCP — local YouTube Music controller, 4-stage song inference, and intranet jukebox"></a><br>
+      <a href="https://github.com/RIAEvangelist/roshi-google-music-mcp"><strong>Roshi's Google Music MCP</strong></a><br>
+      <sub><code>v0.1.1</code> · Media &amp; Jukebox · <code>roshi.music.local</code></sub><br>
+      <sub>Local Google / YouTube Music agent controller with 4-stage song inference from lyrics, movie scenes, or vibes, live queue/playlist control, and shared intranet jukebox with QR pairing.</sub><br>
+      <sub><a href="https://github.com/RIAEvangelist/roshi-google-music-mcp">Source ↗</a> · <a href="https://riaevangelist.github.io/roshi-google-music-mcp/">Site ↗</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/RIAEvangelist/roshi-ftr-mcp"><img src="https://raw.githubusercontent.com/RIAEvangelist/roshi-ftr-mcp/main/assets/roshi-ftr-mcp-header.png" width="100%" alt="Roshi's FTR MCP — native For The Record courtroom audio player, stem splitter, and vault"></a><br>
+      <a href="https://github.com/RIAEvangelist/roshi-ftr-mcp"><strong>Roshi's FTR MCP</strong></a><br>
+      <sub><code>v0.1.1</code> · Courtroom Audio · <code>roshi.ftr.local</code></sub><br>
+      <sub>Native For The Record (<code>.trm</code>) courtroom audio studio with multi-channel stem splitting, WAV/MP3/M4A conversion, clerk log-note parsing, folder watcher, and SHA-256 FTS5 vault.</sub><br>
+      <sub><a href="https://github.com/RIAEvangelist/roshi-ftr-mcp">Source ↗</a> · <a href="https://riaevangelist.github.io/roshi-ftr-mcp/">Site ↗</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/RIAEvangelist/roshi-one-legal-mcp"><img src="https://raw.githubusercontent.com/RIAEvangelist/roshi-one-legal-mcp/main/assets/roshi-one-legal-mcp-header.png" width="100%" alt="Roshi's One Legal MCP — court eFiling, eService, clerk rejection monitor, and conformed-copy vault"></a><br>
+      <a href="https://github.com/RIAEvangelist/roshi-one-legal-mcp"><strong>Roshi's One Legal MCP</strong></a><br>
+      <sub><code>v0.1.2</code> · Legal eFiling · <code>roshi.onelegal.local</code></sub><br>
+      <sub>Local One Legal court eFiling, eService, courtesy copy, and service-of-process workflow with real-time clerk rejection monitoring, draft-first safety gates, and SHA-256 conformed-copy vault.</sub><br>
+      <sub><a href="https://github.com/RIAEvangelist/roshi-one-legal-mcp">Source ↗</a> · <a href="https://riaevangelist.github.io/roshi-one-legal-mcp/">Site ↗</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/RIAEvangelist/roshi-tyler-tech-mcp"><img src="https://raw.githubusercontent.com/RIAEvangelist/roshi-tyler-tech-mcp/main/assets/roshi-tyler-tech-mcp-header.png" width="100%" alt="Roshi's Tyler Tech MCP — multi-state Odyssey File & Serve court eFiling, OCR, and docket vault"></a><br>
+      <a href="https://github.com/RIAEvangelist/roshi-tyler-tech-mcp"><strong>Roshi's Tyler Tech MCP</strong></a><br>
+      <sub><code>v0.1.2</code> · Legal eFiling · <code>roshi.tyler.local</code></sub><br>
+      <sub>Multi-state Tyler Tech Odyssey File &amp; Serve (eFileCA, eFileTX, eFileIL, eFileGA &amp; more) eFiling, eService, clerk monitor, local court PDF OCR, and SHA-256 conformed-copy vault.</sub><br>
+      <sub><a href="https://github.com/RIAEvangelist/roshi-tyler-tech-mcp">Source ↗</a> · <a href="https://riaevangelist.github.io/roshi-tyler-tech-mcp/">Site ↗</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/RIAEvangelist/roshi-truefiling-mcp"><img src="https://raw.githubusercontent.com/RIAEvangelist/roshi-truefiling-mcp/main/assets/roshi-truefiling-mcp-header.png" width="100%" alt="Roshi's TrueFiling MCP — multi-portal ImageSoft TrueFiling 3.0 appellate and state court eFiling vault"></a><br>
+      <a href="https://github.com/RIAEvangelist/roshi-truefiling-mcp"><strong>Roshi's TrueFiling MCP</strong></a><br>
+      <sub><code>v0.1.1</code> · Legal eFiling · <code>roshi.truefiling.local</code></sub><br>
+      <sub>Multi-portal ImageSoft TrueFiling 3.0 (CA Appellate &amp; Supreme Courts, MiFILE, GA, OH) eFiling, eService, Register of Actions sync, and SHA-256 conformed-copy vault.</sub><br>
+      <sub><a href="https://github.com/RIAEvangelist/roshi-truefiling-mcp">Source ↗</a> · <a href="https://riaevangelist.github.io/roshi-truefiling-mcp/">Site ↗</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/RIAEvangelist/roshi-disk-space-mcp"><img src="https://raw.githubusercontent.com/RIAEvangelist/roshi-disk-space-mcp/main/assets/roshi-disk-space-mcp-header.png" width="100%" alt="Roshi's Disk Space MCP — offline Gravity-Well disk analyzer, Bloat Hunter, and safe Recycle Bin cleanup"></a><br>
+      <a href="https://github.com/RIAEvangelist/roshi-disk-space-mcp"><strong>Roshi's Disk Space MCP</strong></a><br>
+      <sub><code>v0.1.1</code> · System Utility · <code>roshi.disk.local</code></sub><br>
+      <sub>100% offline Gravity-Well / Treemap / Sunburst disk analyzer, Bloat Hunter, duplicate detector, and dry-run-first Recycle Bin cleanup dashboard.</sub><br>
+      <sub><a href="https://github.com/RIAEvangelist/roshi-disk-space-mcp">Source ↗</a> · <a href="https://riaevangelist.github.io/roshi-disk-space-mcp/">Site ↗</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/RIAEvangelist/roshi-chase-mcp"><img src="https://raw.githubusercontent.com/RIAEvangelist/roshi-chase-mcp/main/assets/roshi-chase-mcp-header.png" width="100%" alt="Roshi's Chase Bank MCP — strictly read-only local Chase archive, Zelle receipts, and SHA-256 export bundles"></a><br>
+      <a href="https://github.com/RIAEvangelist/roshi-chase-mcp"><strong>Roshi's Chase Bank MCP</strong></a><br>
+      <sub><code>v0.1.1</code> · Personal Finance · <code>roshi.chase.local</code></sub><br>
+      <sub>100% local, strictly read-only Chase Bank &amp; Zelle activity archive, official PDF statements, cleared check scans, offline CSV/QFX/PDF importer, and SHA-256 payment-proof bundles.</sub><br>
+      <sub><a href="https://github.com/RIAEvangelist/roshi-chase-mcp">Source ↗</a> · <a href="https://riaevangelist.github.io/roshi-chase-mcp/">Site ↗</a></sub>
+    </td>
   </tr>
 </table>
+
+Also in the infrastructure suite: [**Roshi's Certificate Manager MCP**](https://github.com/RIAEvangelist/roshi-cert-manager-mcp) (`v0.1.0` · `roshi.certs.local` · [Docs ↗](https://riaevangelist.github.io/roshi-cert-manager-mcp/)) — 100% local Root CA, live Port-443 SNI hot-reload, mDNS &amp; MCP SAN auto-sync, multi-store trust auditing, custom `.local` domains, and encrypted multi-machine CA sync.
+
+## Frameworks, TWiN & creative projects
+
+- [**The Wizard Nexus (TWiN)**](https://github.com/TheWizardNexus/TheWizardNexus) · [Ecosystem Atlas ↗](https://thewizardnexus.github.io/TheWizardNexus/) — Behavioral-health research, **PreCrisis AI**, [KEMPO Public Scores](https://github.com/TheWizardNexus/KEMPO-Public-Scores), [DBOPFS Studio](https://thewizardnexus.github.io/DBOPFS-Studio/), [Arcane OS SDK](https://github.com/TheWizardNexus/arcane-os-sdk), and the [Zen Sentry Foundation](https://thewizardnexus.github.io/Zen-Sentry-Foundation/).
+- [**Life-First Framework**](https://github.com/RIAEvangelist/life-first-framework) · [Site ↗](https://riaevangelist.github.io/life-first-framework/) — Open framework for consequential AI systems that put human life, dignity, agency, and accountability first.
+- [**Starbeard's Library**](https://github.com/RIAEvangelist/starbeards-library) &amp; [**Starbeard's Coloring**](https://github.com/RIAEvangelist/starbeards-coloring) — Offline-first, zero-upload illustrated storybooks and kids' coloring PWA built on DBOPFS.
 
 <!-- profile-music-catalog:start -->
 ## Music catalog

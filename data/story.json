@@ -58,7 +58,7 @@
       "lede": "My favorite technology gives people more agency: restoring a signal, exposing a hidden system, shortening the distance between an idea and a useful tool.",
       "facts": [
         { "value": "Artificial vision", "label": "Second Sight development team" },
-        { "value": "Local first", "label": "DBOPFS Studio" },
+        { "value": "21 MCPs", "label": "Local-first Roshi AI suite" },
         { "value": "ECMAScript", "label": "ActionScript 3 → JavaScript" }
       ],
       "sections": [
@@ -94,6 +94,19 @@
           "links": [
             { "label": "Open DBOPFS Studio", "url": "https://thewizardnexus.github.io/DBOPFS-Studio/", "note": "Live local-first application" },
             { "label": "Watch the 29-second tour", "url": "https://www.youtube.com/watch?v=y8FlLBzy-RU", "note": "DBOPFS Studio 0.1" }
+          ]
+        },
+        {
+          "kicker": "Roshi Local-First MCP Ecosystem",
+          "title": "21 local-first MCP servers built to stay on your own hardware.",
+          "body": [
+            "Across messaging, meetings, local GPU transcription, speech, server security, model/VRAM management, courtroom audio, legal eFiling, disk analysis, and personal archives, the Roshi MCP suite gives AI assistants practical agency without turning private data into a cloud SaaS.",
+            "Every server supports Google Antigravity, Hermes, OpenClaw, Codex, Claude, Cursor, VS Code, and standard MCP clients—coordinated through Roshi's Environment, Server Manager, Model Manager, and Agent Board."
+          ],
+          "links": [
+            { "label": "Roshi's Environment MCP", "url": "https://riaevangelist.github.io/roshi-environment-mcp/", "note": "Local MCP marketplace & AI workday orchestrator" },
+            { "label": "The Wizard Nexus Ecosystem", "url": "https://thewizardnexus.github.io/TheWizardNexus/", "note": "PreCrisis AI, KEMPO, Arcane OS & TWiN" },
+            { "label": "Life-First Framework", "url": "https://riaevangelist.github.io/life-first-framework/", "note": "Human-dignity and accountability framework for AI" }
           ]
         },
         {
@@ -160,6 +173,8 @@
             "My advocacy centers practical tools, community, and honest conversations that respect lived experience—especially for veterans navigating transition, isolation, and mental-health challenges. I care about technology that lowers friction without pretending software can replace human care."
           ],
           "links": [
+            { "label": "Zen Sentry Foundation", "url": "https://thewizardnexus.github.io/Zen-Sentry-Foundation/", "note": "Veteran-owned Texas 501(c)(3) nonprofit" },
+            { "label": "The Wizard Nexus", "url": "https://www.thewizardnexus.com/", "note": "Behavioral health innovation & PreCrisis AI" },
             { "label": "AI Nerd video archive", "url": "https://www.youtube.com/@unclenozaki9325", "note": "Open-source AI and Veteran LifeLine work" }
           ]
         },
