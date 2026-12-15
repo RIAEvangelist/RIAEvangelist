@@ -41,7 +41,7 @@
 <!-- profile-npm-history-chart:start -->
 <p align="center">
   <a href="https://riaevangelist.github.io/RIAEvangelist/#history">
-    <img src="assets/npm-history-chart/2026-12-15T01-41-56.372Z.svg" width="100%" alt="All modules: 1,664,648,166 recorded NPM downloads through December 14, 2026">
+    <img src="assets/npm-history-chart/2026-12-15T03-54-56.335Z.svg" width="100%" alt="All modules: 1,664,648,166 recorded NPM downloads through December 14, 2026">
   </a>
 </p>
 

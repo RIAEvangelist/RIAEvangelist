@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:41:54.376Z",
+  "generatedAt": "2026-12-15T03:54:54.372Z",
   "source": {
     "registry": [
       "https://registry.npmjs.org/-/v1/search?text=maintainer%3Ariaevangelist&size=250",
@@ -390,7 +390,7 @@
     },
     {
       "name": "arcane-os",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "Arcane OS JavaScript SDK, project-local CLI, browser runtime, and repository-portable application packager.",
       "keywords": [
         "arcane-os",
