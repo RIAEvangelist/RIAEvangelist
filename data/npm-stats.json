@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T03:54:54.372Z",
+  "generatedAt": "2026-12-16T02:19:07.462Z",
   "source": {
     "registry": [
       "https://registry.npmjs.org/-/v1/search?text=maintainer%3Ariaevangelist&size=250",
@@ -16,24 +16,24 @@
   "periods": {
     "week": {
       "label": "Weekly",
-      "start": "2026-12-07",
-      "end": "2026-12-13"
+      "start": "2026-12-08",
+      "end": "2026-12-14"
     },
     "month": {
       "label": "Monthly",
-      "start": "2026-11-14",
-      "end": "2026-12-13"
+      "start": "2026-11-15",
+      "end": "2026-12-14"
     },
     "year": {
       "label": "Yearly",
-      "start": "2025-12-14",
-      "end": "2026-12-13"
+      "start": "2025-12-15",
+      "end": "2026-12-14"
     }
   },
   "totals": {
-    "week": 6173748,
-    "month": 24473476,
-    "year": 279773513
+    "week": 6167269,
+    "month": 25198568,
+    "year": 280645364
   },
   "packages": [
     {
@@ -65,9 +65,9 @@
         "homepage": "https://riaevangelist.github.io/js-message/"
       },
       "downloads": {
-        "week": 1403252,
-        "month": 5564716,
-        "year": 64926649
+        "week": 1402861,
+        "month": 5731188,
+        "year": 65123382
       },
       "historicalCaution": null
     },
@@ -98,9 +98,9 @@
         "homepage": "https://riaevangelist.github.io/easy-stack/"
       },
       "downloads": {
-        "week": 1401197,
-        "month": 5554940,
-        "year": 63054297
+        "week": 1400079,
+        "month": 5721180,
+        "year": 63251506
       },
       "historicalCaution": null
     },
@@ -135,9 +135,9 @@
         "homepage": "https://riaevangelist.github.io/event-pubsub/"
       },
       "downloads": {
-        "week": 1382468,
-        "month": 5465138,
-        "year": 62082136
+        "week": 1383797,
+        "month": 5630778,
+        "year": 62277239
       },
       "historicalCaution": null
     },
@@ -169,9 +169,9 @@
         "homepage": "https://riaevangelist.github.io/js-queue/"
       },
       "downloads": {
-        "week": 914459,
-        "month": 3624157,
-        "year": 41600453
+        "week": 913607,
+        "month": 3731377,
+        "year": 41731585
       },
       "historicalCaution": null
     },
@@ -206,9 +206,9 @@
         "homepage": "https://riaevangelist.github.io/node-ipc/"
       },
       "downloads": {
-        "week": 914807,
-        "month": 3631394,
-        "year": 41504352
+        "week": 914752,
+        "month": 3738590,
+        "year": 41635802
       },
       "historicalCaution": null
     },
@@ -241,9 +241,9 @@
         "homepage": "https://riaevangelist.github.io/strong-type/"
       },
       "downloads": {
-        "week": 100293,
-        "month": 404397,
-        "year": 4223203
+        "week": 93649,
+        "month": 412789,
+        "year": 4235941
       },
       "historicalCaution": null
     },
@@ -277,9 +277,9 @@
         "homepage": "https://riaevangelist.github.io/node-cmd/"
       },
       "downloads": {
-        "week": 29695,
-        "month": 126691,
-        "year": 1530890
+        "week": 30056,
+        "month": 130135,
+        "year": 1534406
       },
       "historicalCaution": null
     },
@@ -309,9 +309,9 @@
         "homepage": "https://github.com/RIAEvangelist/js-base64-img#readme"
       },
       "downloads": {
-        "week": 8436,
-        "month": 34731,
-        "year": 403621
+        "week": 8350,
+        "month": 35196,
+        "year": 404987
       },
       "historicalCaution": null
     },
@@ -349,9 +349,9 @@
         "homepage": "https://riaevangelist.github.io/node-http-server/"
       },
       "downloads": {
-        "week": 2610,
-        "month": 9724,
-        "year": 159529
+        "week": 2712,
+        "month": 10070,
+        "year": 159949
       },
       "historicalCaution": null
     },
@@ -382,15 +382,15 @@
         "homepage": "https://github.com/RIAEvangelist/peacenotwar"
       },
       "downloads": {
-        "week": 3201,
-        "month": 13699,
-        "year": 125895
+        "week": 2874,
+        "month": 13931,
+        "year": 126212
       },
       "historicalCaution": null
     },
     {
       "name": "arcane-os",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "description": "Arcane OS JavaScript SDK, project-local CLI, browser runtime, and repository-portable application packager.",
       "keywords": [
         "arcane-os",
@@ -412,9 +412,9 @@
         "homepage": "https://thewizardnexus.github.io/arcane-os-sdk/"
       },
       "downloads": {
-        "week": 1460,
-        "month": 3024,
-        "year": 39719
+        "week": 2206,
+        "month": 3769,
+        "year": 40477
       },
       "historicalCaution": null
     },
@@ -449,9 +449,9 @@
         "homepage": "https://github.com/RIAEvangelist/ansi-colors"
       },
       "downloads": {
-        "week": 3470,
-        "month": 12779,
-        "year": 36975
+        "week": 3597,
+        "month": 12299,
+        "year": 37286
       },
       "historicalCaution": null
     },
@@ -481,9 +481,9 @@
         "homepage": "https://riaevangelist.github.io/vanilla-test/"
       },
       "downloads": {
-        "week": 3499,
-        "month": 12732,
-        "year": 36842
+        "week": 3708,
+        "month": 12333,
+        "year": 37249
       },
       "historicalCaution": null
     },
@@ -516,9 +516,9 @@
         "homepage": "https://github.com/RIAEvangelist/node-dominos-pizza-api"
       },
       "downloads": {
-        "week": 3575,
-        "month": 12586,
-        "year": 30250
+        "week": 3712,
+        "month": 12113,
+        "year": 30572
       },
       "historicalCaution": null
     },
@@ -550,8 +550,8 @@
       },
       "downloads": {
         "week": 71,
-        "month": 319,
-        "year": 3418
+        "month": 320,
+        "year": 3419
       },
       "historicalCaution": null
     },
@@ -587,9 +587,9 @@
         "homepage": "https://riaevangelist.github.io/ws-share/"
       },
       "downloads": {
-        "week": 130,
-        "month": 289,
-        "year": 2494
+        "week": 182,
+        "month": 343,
+        "year": 2552
       },
       "historicalCaution": null
     },
@@ -619,8 +619,8 @@
         "homepage": "https://github.com/RIAEvangelist/serialport-js"
       },
       "downloads": {
-        "week": 119,
-        "month": 176,
+        "week": 112,
+        "month": 174,
         "year": 1933
       },
       "historicalCaution": null
@@ -648,9 +648,9 @@
         "homepage": "https://github.com/RIAEvangelist/awesome-webcomponents#readme"
       },
       "downloads": {
-        "week": 149,
-        "month": 275,
-        "year": 1667
+        "week": 146,
+        "month": 274,
+        "year": 1666
       },
       "historicalCaution": null
     },
@@ -680,8 +680,8 @@
         "homepage": "https://www.diginow.it"
       },
       "downloads": {
-        "week": 169,
-        "month": 300,
+        "week": 165,
+        "month": 297,
         "year": 1442
       },
       "historicalCaution": null
@@ -709,9 +709,9 @@
         "homepage": "https://github.com/RIAEvangelist/ria-app-framework"
       },
       "downloads": {
-        "week": 79,
-        "month": 175,
-        "year": 1333
+        "week": 72,
+        "month": 174,
+        "year": 1332
       },
       "historicalCaution": null
     },
@@ -738,9 +738,9 @@
         "homepage": "https://github.com/RIAEvangelist/node-error-classes"
       },
       "downloads": {
-        "week": 103,
-        "month": 147,
-        "year": 759
+        "week": 101,
+        "month": 143,
+        "year": 758
       },
       "historicalCaution": null
     },
@@ -772,8 +772,8 @@
         "homepage": "https://github.com/RIAEvangelist/parrot-mini-drone#readme"
       },
       "downloads": {
-        "week": 20,
-        "month": 55,
+        "week": 19,
+        "month": 54,
         "year": 429
       },
       "historicalCaution": null
@@ -804,9 +804,9 @@
         "homepage": "https://github.com/RIAEvangelist/Bluetooth-To-Serial-Programming#readme"
       },
       "downloads": {
-        "week": 32,
+        "week": 27,
         "month": 67,
-        "year": 428
+        "year": 427
       },
       "historicalCaution": null
     },
@@ -828,9 +828,9 @@
         "homepage": "https://github.com/RIAEvangelist/react-cpc#readme"
       },
       "downloads": {
-        "week": 27,
+        "week": 25,
         "month": 58,
-        "year": 372
+        "year": 371
       },
       "historicalCaution": null
     },
@@ -863,9 +863,9 @@
         "homepage": "https://github.com/RIAEvangelist/nozaki-components#readme"
       },
       "downloads": {
-        "week": 55,
+        "week": 52,
         "month": 85,
-        "year": 363
+        "year": 362
       },
       "historicalCaution": null
     },
@@ -894,7 +894,7 @@
         "homepage": "https://github.com/RIAEvangelist/ai-cli#readme"
       },
       "downloads": {
-        "week": 50,
+        "week": 46,
         "month": 107,
         "year": 321
       },
@@ -924,7 +924,7 @@
         "homepage": "https://github.com/RIAEvangelist/nozaki#readme"
       },
       "downloads": {
-        "week": 55,
+        "week": 54,
         "month": 81,
         "year": 321
       },
@@ -949,8 +949,8 @@
       },
       "downloads": {
         "week": 17,
-        "month": 47,
-        "year": 308
+        "month": 48,
+        "year": 310
       },
       "historicalCaution": null
     },
@@ -982,8 +982,8 @@
         "homepage": "https://github.com/RIAEvangelist/parrot-jumping-drone#readme"
       },
       "downloads": {
-        "week": 14,
-        "month": 41,
+        "week": 12,
+        "month": 40,
         "year": 287
       },
       "historicalCaution": null
@@ -1015,7 +1015,7 @@
         "homepage": "https://github.com/RIAEvangelist/nwjs-cast"
       },
       "downloads": {
-        "week": 26,
+        "week": 21,
         "month": 47,
         "year": 277
       },
@@ -1043,9 +1043,9 @@
         "homepage": "https://github.com/RIAEvangelist/node-mcdonalds-api#readme"
       },
       "downloads": {
-        "week": 15,
+        "week": 9,
         "month": 44,
-        "year": 257
+        "year": 258
       },
       "historicalCaution": null
     },
@@ -1075,8 +1075,8 @@
         "homepage": "https://github.com/RIAEvangelist/react-cpc-cli#readme"
       },
       "downloads": {
-        "week": 14,
-        "month": 54,
+        "week": 12,
+        "month": 53,
         "year": 254
       },
       "historicalCaution": null
@@ -1104,7 +1104,7 @@
         "homepage": "https://github.com/RIAEvangelist/nozaki-colors#readme"
       },
       "downloads": {
-        "week": 32,
+        "week": 30,
         "month": 56,
         "year": 252
       },
@@ -1137,7 +1137,7 @@
         "homepage": "https://github.com/RIAEvangelist/range-class-js#readme"
       },
       "downloads": {
-        "week": 25,
+        "week": 20,
         "month": 49,
         "year": 233
       },
@@ -1168,7 +1168,7 @@
         "homepage": "https://github.com/RIAEvangelist/parrot-mini-drone#readme"
       },
       "downloads": {
-        "week": 13,
+        "week": 12,
         "month": 39,
         "year": 227
       },
@@ -1199,9 +1199,9 @@
         "homepage": "https://thewizardnexus.github.io/DBOPFS/"
       },
       "downloads": {
-        "week": 8,
-        "month": 20,
-        "year": 216
+        "week": 11,
+        "month": 24,
+        "year": 220
       },
       "historicalCaution": null
     },
@@ -1229,9 +1229,9 @@
         "homepage": "https://github.com/RIAEvangelist/node-papajohns-api#readme"
       },
       "downloads": {
-        "week": 16,
-        "month": 45,
-        "year": 192
+        "week": 14,
+        "month": 46,
+        "year": 193
       },
       "historicalCaution": null
     },
@@ -1258,9 +1258,9 @@
         "homepage": "https://github.com/RIAEvangelist/heart-attack#readme"
       },
       "downloads": {
-        "week": 12,
+        "week": 11,
         "month": 43,
-        "year": 171
+        "year": 173
       },
       "historicalCaution": "Historical registry entry. Its published metadata describes self-replicating behavior; this dashboard does not recommend installation."
     },
@@ -1288,9 +1288,9 @@
         "homepage": "https://github.com/RIAEvangelist/node-veggiegrill-api#readme"
       },
       "downloads": {
-        "week": 15,
-        "month": 27,
-        "year": 156
+        "week": 16,
+        "month": 29,
+        "year": 158
       },
       "historicalCaution": null
     },
@@ -1316,9 +1316,9 @@
         "homepage": "https://github.com/RIAEvangelist/nozaki.ninja#readme"
       },
       "downloads": {
-        "week": 12,
-        "month": 25,
-        "year": 127
+        "week": 11,
+        "month": 26,
+        "year": 128
       },
       "historicalCaution": null
     },
@@ -1344,9 +1344,9 @@
         "homepage": "https://github.com/RIAEvangelist/node-hardees-api#readme"
       },
       "downloads": {
-        "week": 12,
-        "month": 23,
-        "year": 124
+        "week": 9,
+        "month": 24,
+        "year": 125
       },
       "historicalCaution": null
     },
@@ -1373,7 +1373,7 @@
         "homepage": "https://github.com/RIAEvangelist/node-carlsjr-api#readme"
       },
       "downloads": {
-        "week": 12,
+        "week": 9,
         "month": 26,
         "year": 120
       },
@@ -1402,8 +1402,8 @@
         "homepage": "https://github.com/RIAEvangelist/linkedin-reader#readme"
       },
       "downloads": {
-        "week": 13,
-        "month": 27,
+        "week": 11,
+        "month": 26,
         "year": 115
       },
       "historicalCaution": null
@@ -1426,9 +1426,9 @@
         "homepage": null
       },
       "downloads": {
-        "week": 11,
-        "month": 21,
-        "year": 106
+        "week": 12,
+        "month": 23,
+        "year": 108
       },
       "historicalCaution": null
     }
